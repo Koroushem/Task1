@@ -1,0 +1,22 @@
+{
+  "corpus_root": "/Users/koroushemari/Documents/Playground/training/corpus",
+  "dataset_name": "pl1-corpus-export",
+  "labels": [
+    "PL/I"
+  ],
+  "model_contract": {
+    "inference_input": "utf-8 source text",
+    "inference_output": "sorted label probabilities",
+    "output_artifacts": [
+      "saved_model_dir",
+      "labels.json",
+      "metrics.json"
+    ]
+  },
+  "requires_baseline_merge": true,
+  "splits": {
+    "train": "/Users/koroushemari/Documents/Playground/training/splits/train.jsonl",
+    "validation": "/Users/koroushemari/Documents/Playground/training/splits/validation.jsonl"
+  },
+  "version": 1
+}

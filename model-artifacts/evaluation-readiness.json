@@ -1,0 +1,8 @@
+{
+  "blockers": [
+    "model_artifacts_missing"
+  ],
+  "model_dir": "/Users/koroushemari/Documents/Playground/model-artifacts",
+  "status": "blocked",
+  "validation_split": "/Users/koroushemari/Documents/Playground/training/splits/validation.jsonl"
+}

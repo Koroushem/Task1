@@ -1,0 +1,14 @@
+{
+  "blockers": [
+    "need_multilanguage_baseline_corpus",
+    "tensorflow_not_installed",
+    "keras_not_installed"
+  ],
+  "labels": [
+    "PL/I"
+  ],
+  "output_dir": "/Users/koroushemari/Documents/Playground/model-artifacts",
+  "status": "blocked",
+  "train_count": 17,
+  "validation_count": 1
+}

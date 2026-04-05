@@ -1,0 +1,54 @@
+{
+  "duplicate_file_count_removed": 12,
+  "extension_counts": {
+    ".inc": 8,
+    ".pl1": 5617,
+    ".pli": 43,
+    ".txt": 79
+  },
+  "file_role_counts": {
+    "include": 1204,
+    "program": 4541,
+    "unknown": 2
+  },
+  "language_label": "PL/I",
+  "repositories": [
+    "IBM/idz-utilities",
+    "IBM/zopeneditor-sample",
+    "benni-wdev/pliExamples",
+    "cbttape-overflow/COV276",
+    "cbttape-overflow/COV281",
+    "cbttape-overflow/COV282",
+    "cbttape-overflow/COV284",
+    "cbttape-overflow/COV285",
+    "cbttape-overflow/COV286",
+    "cbttape-overflow/COV290",
+    "cbttape-overflow/COV293",
+    "cbttape-overflow/COV294",
+    "dancrossnyc/multics",
+    "fermyno/mainframe",
+    "jcnnrts/RIF",
+    "mainframed/CBTTAPE/CBT066",
+    "mainframed/CBTTAPE/CBT091",
+    "mainframed/CBTTAPE/CBT094",
+    "mainframed/CBTTAPE/CBT183",
+    "mainframed/CBTTAPE/CBT337",
+    "mainframed/CBTTAPE/CBT357",
+    "mainframed/CBTTAPE/CBT368",
+    "mainframed/CBTTAPE/CBT714",
+    "mainframed/CBTTAPE/CBT897",
+    "mainframed/CBTTAPE/CBT900",
+    "mainframed/CBTTAPE/CBT982",
+    "zosconnect/sample-ims-large-data",
+    "zosconnect/sample-oas3-requester"
+  ],
+  "score_stats": {
+    "avg": 11.08091178005916,
+    "max": 19,
+    "min": 5
+  },
+  "total_line_count": 2216467,
+  "total_symbol_count": 6920356,
+  "unique_file_count": 5747,
+  "unique_repository_count": 28
+}

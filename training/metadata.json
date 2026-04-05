@@ -1,0 +1,26 @@
+{
+  "expected_artifacts": {
+    "metadata": "/Users/koroushemari/Documents/Playground/training/metadata.json",
+    "train_split": "/Users/koroushemari/Documents/Playground/training/splits/train.jsonl",
+    "training_manifest": "/Users/koroushemari/Documents/Playground/training/manifest.json",
+    "validation_split": "/Users/koroushemari/Documents/Playground/training/splits/validation.jsonl"
+  },
+  "language_labels": [
+    "PL/I"
+  ],
+  "note": "Merge this PL/I export with the baseline multi-language corpus before training a classifier.",
+  "repo_split_map": {
+    "IBM/idz-utilities": "train",
+    "IBM/zopeneditor-sample": "train",
+    "benni-wdev/pliExamples": "train",
+    "fermyno/mainframe": "validation"
+  },
+  "split_counts": {
+    "train": 17,
+    "validation": 1
+  },
+  "training_blockers": [
+    "single_label_export_only",
+    "baseline_multilanguage_corpus_required_for_classifier_training"
+  ]
+}

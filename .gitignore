@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local cloned repositories and extracted corpus data are large and reproducible.
+/data/repos/
+/data/extracted/
+/data/raw/extracted/
+/test-output/
+
+# Transient git state.
+/.git/index.lock

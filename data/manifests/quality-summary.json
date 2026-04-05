@@ -1,0 +1,9 @@
+{
+  "acceptance_ratio": 0.8276803679218167,
+  "accepted_count": 5759,
+  "accepted_sample_count": 10,
+  "rejected_count": 1199,
+  "rejected_sample_count": 10,
+  "sample_size_requested": 10,
+  "sampling_seed": 42
+}

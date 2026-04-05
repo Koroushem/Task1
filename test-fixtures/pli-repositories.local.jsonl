@@ -1,0 +1,1 @@
+{"source_host":"local","repo_url":"file:///Users/koroushemari/Documents/Playground/test-fixtures/source-repo","repo_slug":"local/source-repo","discovery_query_id":"pli.general.01","discovery_method":"local_fixture","notes":"Local fixture repository for end-to-end ingestion and extraction tests."}

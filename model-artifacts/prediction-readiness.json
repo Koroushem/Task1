@@ -1,0 +1,9 @@
+{
+  "blockers": [
+    "model_artifacts_missing"
+  ],
+  "model_dir": "/Users/koroushemari/Documents/Playground/model-artifacts",
+  "sample_path": "/Users/koroushemari/Documents/Playground/data/extracted/accepted/IBM__zopeneditor-sample/PLI__PSAM1.pli",
+  "sample_size_bytes": 11823,
+  "status": "blocked"
+}
